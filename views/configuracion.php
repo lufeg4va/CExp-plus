@@ -1,4 +1,6 @@
-<?php
+<?php 
+require_once '../config/auth_admin.php';
+
 $titulo_pagina = 'Configuracion - Consultorio Medico Maroca';
 $pagina_activa = 'configuracion';
 
